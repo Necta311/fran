@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yacimientos arqueológicos y Ciudades Históricas</title>
+  <style>
+    :root{
+      --accent:#2b5d5d;
+      --muted:#6b6b6b;
+      --card-bg:#ffffff;
+      --page-bg:#f4f6f8;
+      --max-width:1100px;
+    }
+    html,body{margin:0;padding:0;background:var(--page-bg);font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+    .container{max-width:var(--max-width);margin:28px auto;padding:24px;}
+    header{display:flex;align-items:center;gap:18px;margin-bottom:22px;}
+    header .logo{width:72px;height:72px;background:linear-gradient(135deg,#2b5d5d,#4aa1a1);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;}
+    h1{margin:0;font-size:1.6rem;color:var(--accent);}
+    p.lead{color:var(--muted);margin:6px 0 0;}
+    nav{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;}
+    nav a{color:var(--accent);text-decoration:none;padding:8px 12px;border-radius:8px;border:1px solid transparent;font-weight:600}
+    nav a:hover{background:#e8f3f3;border-color:#d1e8e8}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:20px;}
+    .card{background:var(--card-bg);border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(20,30,40,0.06);overflow:hidden;}
+    .card h2{margin:0 0 8px;font-size:1.05rem;color:var(--accent)}
+    .card p{margin:0 0 12px;color:var(--muted);line-height:1.4}
+    figure{margin:0;}
+    img.responsive{
+      width:100%;
+      height:auto;
+      display:block;
+      border-radius:8px;
+      object-fit:cover;
+    }
+    figcaption{font-size:0.85rem;color:var(--muted);margin-top:8px;}
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:12px;
+      margin-top:12px;
+    }
+    footer{margin-top:22px;padding:18px;text-align:center;color:var(--muted);font-size:0.9rem}
+    /* Small helpers */
+    .small{font-size:0.85rem}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600;}
+    @media (max-width:520px){
+      header{gap:12px}
+      .logo{width:56px;height:56px;font-size:18px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">ARQ</div>
+      <div>
+        <h1>Yacimientos arqueológicos & Ciudades históricas</h1>
+        <p class="lead">Una página didáctica con fotos de alta calidad y descripciones. Diseñada para poder editarla fácilmente en Notas.</p>
+        <nav>
+          <a href="#introduccion">Introducción</a>
+          <a href="#sitios">Sitios destacados</a>
+          <a href="#galeria">Galería</a>
+          <a href="#consejos">Consejos</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="introduccion" class="card">
+      <h2>Introducción</h2>
+      <p>Los yacimientos arqueológicos y las ciudades históricas nos conectan con culturas antiguas. En esta página verás ejemplos emblemáticos, imágenes en alta resolución y textos cortos listos para editar o ampliar según tu trabajo de informática escolar.</p>
+    </section>
+
+    <section id="sitios" class="grid" aria-label="Sitios destacados">
+      <article class="card">
+        <h2>Machu Picchu (Perú)</h2>
+        <figure>
+          <!-- imagen desde Wikimedia Commons con Special:FilePath para servir el archivo original -->
+          <img 
+            class="responsive" 
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Machu_Picchu,_Peru.jpg" 
+            alt="Vista panorámica de Machu Picchu, Perú" 
+            loading="lazy"
+          >
+          <figcaption class="small">Ciudadela Inca en la cima de los Andes — foto (Wikimedia Commons).</figcaption>
+        </figure>
+        <p class="small">Machu Picchu es una ciudadela inca del siglo XV, ubicada en la región de Cusco. Su arquitectura y terrazas agrícolas son un excelente ejemplo de ingeniería prehispánica.</p>
+        <p><a class="btn" href="https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru.jpg" target="_blank" rel="noopener">Ver fuente de la imagen</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Chichén Itzá (México)</h2>
+        <figure>
+          <img 
+            class="responsive" 
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Chichen_Itza_3.jpg" 
+            alt="Pirámide de Kukulkán en Chichén Itzá, México" 
+            loading="lazy"
+          >
+          <figcaption class="small">Pirámide de Kukulkán — Chichén Itzá (Wikimedia Commons).</figcaption>
+        </figure>
+        <p class="small">Centro ceremonial maya famoso por la pirámide de Kukulkán. La geometría del sitio refleja conocimientos astronómicos avanzados.</p>
+        <p><a class="btn" href="https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg" target="_blank" rel="noopener">Ver fuente de la imagen</a></p>
+      </article>
+    </section>
+
+    <section id="galeria" class="card">
+      <h2>Galería de imágenes (alta resolución)</h2>
+      <p class="small">Las imágenes están enlazadas directamente al archivo original en Wikimedia Commons para asegurar que se descarguen y se muestren correctamente.</p>
+
+      <div class="gallery" aria-hidden="false">
+        <figure>
+          <img class="responsive" src="https://commons.wikimedia.org/wiki/Special:FilePath/Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG" alt="Machu Picchu - casas antiguas" loading="lazy">
+          <figcaption class="small">Machu Picchu — vista de casas antiguas. <a href="https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG" target="_blank" rel="noopener">Fuente</a></figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://commons.wikimedia.org/wiki/Special:FilePath/Over_Machu_Picchu.jpg" alt="Vista aérea de Machu Picchu" loading="lazy">
+          <figcaption class="small">Vista aérea (Wikimedia). <a href="https://commons.wikimedia.org/wiki/File:Over_Machu_Picchu.jpg" target="_blank" rel="noopener">Fuente</a></figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://commons.wikimedia.org/wiki/Special:FilePath/Chichen_Itz%C3%A1_Tierra.jpg" alt="Chichén Itzá - Pirámide y césped" loading="lazy">
+          <figcaption class="small">Chichén Itzá — Pirámide de Kukulkán. <a href="https://commons.wikimedia.org/wiki/File:Chichen_Itz%C3%A1_Tierra.jpg" target="_blank" rel="noopener">Fuente</a></figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://commons.wikimedia.org/wiki/Special:FilePath/Machu_Picchu_early_morning.JPG" alt="Machu Picchu temprano en la mañana" loading="lazy">
+          <figcaption class="small">Machu Picchu, temprano en la mañana. <a href="https://commons.wikimedia.org/wiki/File:Machu_Picchu_early_morning.JPG" target="_blank" rel="noopener">Fuente</a></figcaption>
+        </figure>
+      </div>
+    </section>
+    </footer>
+  </div>
+</body>
+</html>
